@@ -191,7 +191,7 @@ section, #content > div {
     align-items: stretch;
     flex-direction: column;
     flex-wrap: wrap;
-    height: 450px;    
+    height: 500px;    
 }
 
 section > * {
